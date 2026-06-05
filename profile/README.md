@@ -1,24 +1,37 @@
 # Coarobo GK
 
-Coarobo GK provides consulting services for innovative robotics solutions powered by state-of-the-art artificial intelligence: [https://coarobo.com/](https://coarobo.com/).
+> *Coarobo: Core Robotics.*
 
-## Mission
+Coarobo GK provides consulting services for innovative robotics solutions powered by state-of-the-art artificial intelligence.
 
-*"Provide the necessary expertise and toolchains to **lower the technological barriers** of robotics with continuous integration so that multidisciplinary teams of researchers and developers can **make abstraction of complex deployment processes** to implement their innovative solutions faster."*
+## 🎯 Guiding Principles
 
-## Contribution
+**Mission**
 
-Coarobo GK contributes to its mission by creating and maintaining software development environments in the form of encapsulated containers as a deployment vehicle for researchers and developers in the fields of service robotics and artificial intelligence.
-Our solutions are free and open-source.
-We provide premium expertise for on-premises installation, training, deployment, support and custom features upon request.
+Coarobo GK lowers the technological barriers of robotics by providing the expertise and toolchains that empower multidisciplinary teams of researchers and developers to abstract away complex deployment processes and bring innovative solutions to life faster.
 
-## Values
+**Vision**
 
-* > **Educate Experts**
-* > **Share Knowledge**
-* > **Provide Tooling**
+Coarobo GK aspires to be the trusted partner of choice for turning robotics and physical AI research into reliable, deployable systems for academia, industry, and the public sector, in Japan and worldwide.
 
-## Legal
+**Contribution**
 
-Coarobo GK is registered as a [*godo kaisha* (合同会社)](https://en.wikipedia.org/wiki/G%C5%8Dd%C5%8D_gaisha), abbreviated GK, in the Kyoto Prefecture with the corporate number [3130003006326](https://www.houjin-bangou.nta.go.jp/en/henkorireki-johoto.html?selHouzinNo=3130003006326).
-The official registration page of Coarobo GK can be found in the [Social Security and Tax Number System](https://www.houjin-bangou.nta.go.jp/henkorireki-johoto.html?selHouzinNo=3130003006326) of the Japan National Tax Agency.
+Coarobo GK builds and maintains containerized software environments that serve as deployment vehicles for researchers and developers in the fields of service robotics and artificial intelligence, turning breakthroughs into reproducible, deployable systems.
+
+## 💡 Core Values
+
+> **Deep Expertise** — World-class robotics and AI guidance grounded in peer-reviewed research and competitive engineering.
+
+> **Open Knowledge** — Transparent knowledge shared with the global research community through open-source releases and publications.
+
+> **Reliable Tooling** — Stable, reproducible development environments built for multidisciplinary teams to ship faster with confidence.
+
+## 🔗 Links
+
+* LinkedIn: https://www.linkedin.com/company/coarobo/
+* X: https://twitter.com/coarobo/
+* Instagram: https://www.instagram.com/coarobo_gk/
+* Website: https://coarobo.com/
+* YouTube: https://www.youtube.com/@coarobo
+* GitLab: https://gitlab.com/coarobo
+* GitHub: https://github.com/coarobo

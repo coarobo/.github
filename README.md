@@ -1,7 +1,9 @@
 # `.github`
 
 Special repository used to add a `README.md` to Coarobo GK's GitHub organization profile, visible to anyone.
-Official documentation: [https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile)
+
+> [!TIP]
+> Official documentation: https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile
 
 ## Create Public `README.md`
 
