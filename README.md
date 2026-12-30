@@ -1,18 +1,11 @@
 # `.github`
 
-Special repository used to add a `README.md` to Coarobo GK's GitHub organization profile, visible to anyone.
+Special repository that holds the profile of Coarobo GK on GitHub, visible to anyone.
 
 > [!TIP]
 > Official documentation: https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile
 
-## Create Public `README.md`
+## 📄 Public Profile
 
-Create a public repository called `.github`.
-Once created, add a `/profile/README.md`.
-The `README.md` will appear on Coarobo GK's GitHub organization profile, visible to anyone.
-
-## Create Member `README.md`
-
-Create a private repository called `.github-private`.
-Once created, add a `/profile/README.md`.
-The `README.md` will appear on Coarobo GK's GitHub organization profile, visible only to members of the organization.
+GitHub shows `profile/README.md` on the page of the organization, https://github.com/coarobo.
+Its text follows the company profile on https://coarobo.com/en/company-profile/ and the profile of the GitLab group https://gitlab.com/coarobo, so a change starts on the website and reaches each profile by hand.

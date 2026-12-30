@@ -16,20 +16,26 @@ Coarobo GK aspires to be the trusted partner of choice for turning robotics and 
 
 **Contribution**
 
-Coarobo GK builds and maintains containerized software environments that serve as deployment vehicles for researchers and developers in the fields of service robotics and artificial intelligence, turning breakthroughs into reproducible, deployable systems.
+Coarobo GK builds and maintains containerized software development environments (SDEs) that serve as deployment vehicles for researchers and developers in the fields of service robotics and artificial intelligence, turning breakthroughs into reproducible, deployable systems.
 
 ## 💡 Core Values
 
-> **Deep Expertise** — World-class robotics and AI guidance grounded in peer-reviewed research and competitive engineering.
+> **Deep Expertise**
+>
+> World-class robotics and AI guidance grounded in peer-reviewed research and competitive engineering.
 
-> **Open Knowledge** — Transparent knowledge shared with the global research community through open-source releases and publications.
+> **Open Knowledge**
+>
+> Transparent knowledge shared with the global research community through open-source releases and publications.
 
-> **Reliable Tooling** — Stable, reproducible development environments built for multidisciplinary teams to ship faster with confidence.
+> **Reliable Tooling**
+>
+> Stable, reproducible development environments built for multidisciplinary teams to ship faster with confidence.
 
-## 🔗 Links
+## 🔗 Official Links
 
 * LinkedIn: https://www.linkedin.com/company/coarobo/
-* X: https://twitter.com/coarobo/
+* X: https://x.com/coarobo/
 * Instagram: https://www.instagram.com/coarobo_gk/
 * Website: https://coarobo.com/
 * YouTube: https://www.youtube.com/@coarobo
